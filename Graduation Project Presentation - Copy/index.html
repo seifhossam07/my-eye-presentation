@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY EYE — AI-Powered Assistive Vision App</title>
+  <meta name="description" content="A futuristic slide deck presentation for MY EYE - AI-Powered Assistive Vision App for the Visually Impaired.">
+  <!-- Google Fonts: Outfit (modern sans), Cairo (elegant Arabic sans), Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Particle Canvas -->
+  <canvas id="ambient-canvas"></canvas>
+
+  <!-- Presentation Wrapper -->
+  <div id="presentation">
+    <!-- Header -->
+    <header class="pres-header">
+      <div class="logo">
+        <span class="logo-eye"><i class="fa-solid fa-eye-slash"></i></span>
+        <span class="logo-text">MY<span class="highlight">EYE</span></span>
+      </div>
+      <div class="pres-subtitle">Graduation Project Presentation — Batch 1</div>
+    </header>
+
+    <!-- Slides Container -->
+    <main class="slides-container">
+      
+      <!-- Slide 1: Cover -->
+      <section class="slide active" id="slide-1">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-microchip"></i> AI-POWERED ACCESSIBILITY</div>
+            <h1 class="main-title">MY <span class="gradient-text">EYE</span></h1>
+            <p class="subtitle">AI-Powered Assistive Vision App for the Visually Impaired</p>
+            <div class="accent-line"></div>
+            <p class="slide-desc">Turning the smartphone into a digital eye, restoring independence through sound.</p>
+            <p class="slide-desc-ar" dir="rtl">تحويل الهاتف الذكي إلى عين رقمية، وإعادة الاستقلالية عبر الصوت.</p>
+          </div>
+          <div class="visual-side">
+            <div class="phone-mockup-wrapper">
+              <div class="phone-glow"></div>
+              <div class="phone-mockup">
+                <div class="phone-screen">
+                  <div class="camera-lens">
+                    <div class="lens-reflection"></div>
+                  </div>
+                  <div class="phone-ui">
+                    <div class="pulse-ring"></div>
+                    <div class="pulse-ring ring-2"></div>
+                    <div class="pulse-ring ring-3"></div>
+                    <i class="fa-solid fa-eye scan-icon"></i>
+                    <div class="scan-bar"></div>
+                  </div>
+                </div>
+              </div>
+              <!-- Camera Beam SVG -->
+              <svg class="camera-beam" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="beam-grad" cx="50%" cy="0%" r="80%">
+                    <stop offset="0%" stop-color="var(--color-electric)" stop-opacity="0.8"/>
+                    <stop offset="50%" stop-color="var(--color-purple)" stop-opacity="0.3"/>
+                    <stop offset="100%" stop-color="transparent" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <polygon points="200,80 0,380 400,380" fill="url(#beam-grad)"/>
+              </svg>
+              <!-- AI Particle overlay -->
+              <div class="ai-particles-container">
+                <div class="ai-particle p1"></div>
+                <div class="ai-particle p2"></div>
+                <div class="ai-particle p3"></div>
+                <div class="ai-particle p4"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 2: The Problem -->
+      <section class="slide" id="slide-2">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge badge-warning"><i class="fa-solid fa-circle-exclamation"></i> THE CHALLENGE</div>
+            <h2 class="slide-title">The Problem</h2>
+            <p class="slide-desc">Everyday visual tasks become difficult without accessible assistance.</p>
+            <p class="slide-desc-ar" dir="rtl">المهام البصرية اليومية تصبح صعبة بدون مساعدة ميسرة.</p>
+            
+            <div class="highlight-card warning-accent">
+              <p>Visual impairment isolates individuals from their environment, turning basic actions into complex hazards.</p>
+              <p class="ar" dir="rtl">الضعف البصري يعزل الأفراد عن بيئتهم، ويحول الأفعال البسيطة إلى مخاطر معقدة.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <!-- Problem Universe -->
+            <div class="universe-container" id="problem-universe">
+              <!-- Central 3D Eye -->
+              <div class="eye-3d-wrapper">
+                <svg class="eye-3d" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Eye Outer Glow -->
+                  <defs>
+                    <radialGradient id="eye-glow-grad" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="var(--color-warning-glow)" stop-opacity="0.6"/>
+                      <stop offset="100%" stop-color="transparent" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="eye-iris-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#ff0055"/>
+                      <stop offset="100%" stop-color="#8b0000"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="100" cy="100" r="90" fill="url(#eye-glow-grad)"/>
+                  <!-- Eye Sclera -->
+                  <path d="M20,100 Q100,40 180,100 Q100,160 20,100 Z" fill="#0f0b14" stroke="#ff2a5f" stroke-width="2" />
+                  <!-- Iris -->
+                  <circle cx="100" cy="100" r="30" fill="url(#eye-iris-grad)" stroke="#ff2a5f" stroke-width="1" id="problem-eye-iris"/>
+                  <!-- Pupil (tracks mouse) -->
+                  <circle cx="100" cy="100" r="14" fill="#03030c" id="problem-eye-pupil"/>
+                  <!-- Pupil Reflection -->
+                  <circle cx="94" cy="94" r="4" fill="#fff" opacity="0.8" id="problem-eye-reflection"/>
+                </svg>
+                <div class="orbit-rings">
+                  <div class="orbit-ring ring-1"></div>
+                  <div class="orbit-ring ring-2"></div>
+                </div>
+              </div>
+
+              <!-- Orbiting Problem Nodes -->
+              <div class="orbiting-nodes-container">
+                <div class="orbit-node node-obstacle" style="--delay: 0s;">
+                  <div class="node-glow-ball"></div>
+                  <span class="node-label">Obstacles<br><span class="ar">العوائق</span></span>
+                </div>
+                <div class="orbit-node node-text" style="--delay: -1.6s;">
+                  <div class="node-glow-ball"></div>
+                  <span class="node-label">Reading Text<br><span class="ar">قراءة النصوص</span></span>
+                </div>
+                <div class="orbit-node node-currency" style="--delay: -3.2s;">
+                  <div class="node-glow-ball"></div>
+                  <span class="node-label">Currency<br><span class="ar">العملات</span></span>
+                </div>
+                <div class="orbit-node node-medicine" style="--delay: -4.8s;">
+                  <div class="node-glow-ball"></div>
+                  <span class="node-label">Medicine<br><span class="ar">الأدوية</span></span>
+                </div>
+                <div class="orbit-node node-surroundings" style="--delay: -6.4s;">
+                  <div class="node-glow-ball"></div>
+                  <span class="node-label">Surroundings<br><span class="ar">البيئة</span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 3: Why It Matters -->
+      <section class="slide" id="slide-3">
+        <div class="slide-content vertical-layout">
+          <div class="center-header">
+            <div class="badge"><i class="fa-solid fa-circle-nodes"></i> IMPACT</div>
+            <h2 class="slide-title">Why It <span class="gradient-text">Matters</span></h2>
+            <p class="slide-desc">This is not only a technical challenge — it directly affects safety, independence, and basic human dignity.</p>
+            <p class="slide-desc-ar" dir="rtl">هذه ليست مجرد مشكلة تقنية، بل هي أمر يؤثر بشكل مباشر على الأمان، الاستقلالية، والكرامة الإنسانية.</p>
+          </div>
+          
+          <div class="pillars-container">
+            <!-- Pillar 1: Safety -->
+            <div class="pillar-card">
+              <div class="pillar-glow"></div>
+              <div class="pillar-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <h3 class="pillar-title">Safety</h3>
+              <h4 class="pillar-title-ar" dir="rtl">الأمان</h4>
+              <p class="pillar-text">Preventing dangerous collisions, navigating unfamiliar streets, and avoiding hazards in real time.</p>
+              <p class="pillar-text-ar" dir="rtl">تجنب الاصطدامات الخطرة، والتنقل في الشوارع غير المألوفة، وتفادي المخاطر فوراً.</p>
+            </div>
+
+            <!-- Pillar 2: Independence -->
+            <div class="pillar-card">
+              <div class="pillar-glow"></div>
+              <div class="pillar-icon"><i class="fa-solid fa-compass"></i></div>
+              <h3 class="pillar-title">Independence</h3>
+              <h4 class="pillar-title-ar" dir="rtl">الاستقلالية</h4>
+              <p class="pillar-text">Navigating public transport, reading daily signs, and identifying objects without needing a sighted guide.</p>
+              <p class="pillar-text-ar" dir="rtl">استخدام وسائل النقل العام، وقراءة اللوحات اليومية، وتحديد الأشياء دون الحاجة لمرشد.</p>
+            </div>
+
+            <!-- Pillar 3: Confidence -->
+            <div class="pillar-card">
+              <div class="pillar-glow"></div>
+              <div class="pillar-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+              <h3 class="pillar-title">Confidence</h3>
+              <h4 class="pillar-title-ar" dir="rtl">الثقة بالنفس</h4>
+              <p class="pillar-text">Empowering users to shop, read, and travel comfortably with a constant virtual assistant at hand.</p>
+              <p class="pillar-text-ar" dir="rtl">تمكين المستخدمين من التسوق والقراءة والسفر براحة مع مساعد افتراضي دائم بين أيديهم.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4: Target Users -->
+      <section class="slide" id="slide-4">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-users"></i> TARGET USERS</div>
+            <h2 class="slide-title">Designed for <span class="gradient-text">Accessibility</span></h2>
+            <p class="slide-desc">Tailored from the ground up to address the unique needs of blind and visually impaired users.</p>
+            <p class="slide-desc-ar" dir="rtl">مصمم بالكامل لتلبية الاحتياجات الفريدة للمكفوفين وضعاف البصر.</p>
+
+            <ul class="points-list">
+              <li>
+                <div class="point-number">01</div>
+                <div class="point-body">
+                  <strong>Voice-First Experience / تجربة صوتية أولية</strong>
+                  <p>All core actions are guided and triggered through audio prompts and acoustic feedback.</p>
+                </div>
+              </li>
+              <li>
+                <div class="point-number">02</div>
+                <div class="point-body">
+                  <strong>Simple Screen Interactions / تفاعلات شاشة مبسطة</strong>
+                  <p>Large gesture tap zones, minimizing search times on the viewport.</p>
+                </div>
+              </li>
+              <li>
+                <div class="point-number">03</div>
+                <div class="point-body">
+                  <strong>Fast Audio Feedback / استجابة صوتية سريعة</strong>
+                  <p>Immediate text-to-speech feedback minimizes waiting and increases navigation safety.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="visual-side">
+            <div class="silhouette-container">
+              <div class="pulse-waves">
+                <div class="wave wave-1"></div>
+                <div class="wave wave-2"></div>
+                <div class="wave wave-3"></div>
+              </div>
+              <svg class="silhouette-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="silhouette-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="var(--color-electric)" stop-opacity="0.8"/>
+                    <stop offset="100%" stop-color="var(--color-purple)" stop-opacity="0.1"/>
+                  </linearGradient>
+                </defs>
+                <!-- Silhouette Head & Shoulders -->
+                <path d="M100,25 C115,25 125,35 125,50 C125,65 115,75 100,75 C85,75 75,65 75,50 C75,35 85,25 100,25 Z
+                         M50,150 C50,115 70,105 100,105 C130,105 150,115 150,150 L50,150 Z" 
+                      fill="url(#silhouette-grad)" stroke="var(--color-electric)" stroke-width="1.5" />
+                
+                <!-- Auditory focus/hearing rings near head -->
+                <circle cx="100" cy="50" r="60" fill="none" stroke="var(--color-purple)" stroke-dasharray="10 15" stroke-width="1" opacity="0.6"/>
+                <circle cx="100" cy="50" r="45" fill="none" stroke="var(--color-electric)" stroke-dasharray="5 5" stroke-width="1" opacity="0.8"/>
+              </svg>
+              <!-- Icon anchors showing auditory guidance concept -->
+              <div class="sound-node sn-1"><i class="fa-solid fa-volume-high"></i></div>
+              <div class="sound-node sn-2"><i class="fa-solid fa-ear-listen"></i></div>
+              <div class="sound-node sn-3"><i class="fa-solid fa-microphone"></i></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 5: The Idea Behind MY EYE -->
+      <section class="slide" id="slide-5">
+        <div class="slide-content vertical-layout">
+          <div class="center-header">
+            <div class="badge"><i class="fa-solid fa-lightbulb"></i> THE CONCEPT</div>
+            <h2 class="slide-title">The Idea Behind <span class="gradient-text">MY EYE</span></h2>
+            <p class="slide-desc">Use the phone’s camera to capture the environment, analyze the visual feed via cloud-based and local AI model networks, and convert results into voice instructions.</p>
+            <p class="slide-desc-ar" dir="rtl">استخدام كاميرا الهاتف لالتقاط البيئة المحيطة، وتحليلها عبر شبكات الذكاء الاصطناعي، وتحويل النتائج إلى توجيهات صوتية واضحة.</p>
+          </div>
+
+          <div class="flow-diagram-container">
+            <!-- Box 1 -->
+            <div class="flow-node">
+              <div class="node-icon"><i class="fa-solid fa-camera"></i></div>
+              <h3>1. Camera</h3>
+              <h4 dir="rtl">الكاميرا</h4>
+              <p>Captures real-time surroundings</p>
+            </div>
+
+            <!-- Path 1 -->
+            <div class="flow-path">
+              <svg viewBox="0 0 100 20" preserveAspectRatio="none">
+                <path d="M0,10 L100,10" stroke="var(--color-purple)" stroke-width="2" fill="none" stroke-dasharray="6 6" class="animated-dash-path"/>
+                <polygon points="95,5 100,10 95,15" fill="var(--color-electric)"/>
+              </svg>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="flow-node pulse-node">
+              <div class="node-icon"><i class="fa-solid fa-brain"></i></div>
+              <h3>2. AI Processing</h3>
+              <h4 dir="rtl">الذكاء الاصطناعي</h4>
+              <p>Object recognition & voice synth</p>
+            </div>
+
+            <!-- Path 2 -->
+            <div class="flow-path">
+              <svg viewBox="0 0 100 20" preserveAspectRatio="none">
+                <path d="M0,10 L100,10" stroke="var(--color-purple)" stroke-width="2" fill="none" stroke-dasharray="6 6" class="animated-dash-path"/>
+                <polygon points="95,5 100,10 95,15" fill="var(--color-electric)"/>
+              </svg>
+            </div>
+
+            <!-- Box 3 -->
+            <div class="flow-node">
+              <div class="node-icon"><i class="fa-solid fa-volume-high"></i></div>
+              <h3>3. Voice Feedback</h3>
+              <h4 dir="rtl">التوجيه الصوتي</h4>
+              <p>Clear, direct audio guidance</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 6: Voice-First Experience -->
+      <section class="slide" id="slide-6">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-hand-pointer"></i> GESTURE DESIGN</div>
+            <h2 class="slide-title">Voice-First <span class="gradient-text">Experience</span></h2>
+            <p class="slide-desc">The application interface is fully simplified to minimize vision dependencies using core gestures.</p>
+            <p class="slide-desc-ar" dir="rtl">واجهة التطبيق مبسطة تماماً لتقليل الاعتماد على الرؤية باستخدام إيماءات أساسية.</p>
+
+            <div class="gesture-grid">
+              <div class="gesture-card">
+                <span class="gesture-icon"><i class="fa-solid fa-angles-right"></i></span>
+                <div>
+                  <h4>Swipe to Navigate / السحب للتنقل</h4>
+                  <p>Swiping left/right cycles through the available tools and modes.</p>
+                </div>
+              </div>
+              <div class="gesture-card">
+                <span class="gesture-icon-double"><i class="fa-solid fa-hand-pointer"></i><sup>x2</sup></span>
+                <div>
+                  <h4>Double Tap to Select / النقر المزدوج للتأكيد</h4>
+                  <p>Tapping anywhere twice selects and triggers the current tool.</p>
+                </div>
+              </div>
+              <div class="gesture-card">
+                <span class="gesture-icon"><i class="fa-solid fa-bullhorn"></i></span>
+                <div>
+                  <h4>Audio Feedback / المساعد الصوتي</h4>
+                  <p>Continuous screen announcements state which tools are focused.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="interactive-mockup-container">
+              <div class="mockup-hint">Click / Tap mockup screen to test gesture simulation</div>
+              <div class="phone-mockup interactive-phone" id="interactive-phone">
+                <div class="phone-screen">
+                  <div class="audio-waves" id="mockup-audio-waves">
+                    <span class="wave-bar wb-1"></span>
+                    <span class="wave-bar wb-2"></span>
+                    <span class="wave-bar wb-3"></span>
+                    <span class="wave-bar wb-4"></span>
+                    <span class="wave-bar wb-5"></span>
+                  </div>
+                  <div class="gesture-overlay" id="gesture-overlay">
+                    <span id="voice-overlay-text">Double Tap to Scan</span>
+                  </div>
+                  <!-- Gesture ripples will be appended dynamically via JavaScript -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 7: Main User Flow -->
+      <section class="slide" id="slide-7">
+        <div class="slide-content vertical-layout">
+          <div class="center-header">
+            <div class="badge"><i class="fa-solid fa-route"></i> FLOWCHART</div>
+            <h2 class="slide-title">Main User <span class="gradient-text">Flow</span></h2>
+            <p class="slide-desc">A simple, repeatable journey that provides assistive results in seconds.</p>
+            <p class="slide-desc-ar" dir="rtl">رحلة بسيطة ومكررة توفر نتائج مساعدة في ثوانٍ معدودة.</p>
+          </div>
+
+          <div class="timeline-container">
+            <div class="timeline-line">
+              <div class="timeline-progress-bar" id="timeline-progress-bar"></div>
+            </div>
+            
+            <div class="timeline-steps">
+              <!-- Step 1 -->
+              <div class="timeline-step step-active" data-step="1">
+                <div class="step-circle">1</div>
+                <div class="step-info">
+                  <h4>Open App</h4>
+                  <h5 dir="rtl">فتح التطبيق</h5>
+                  <p>Triggered via shortcut or voice</p>
+                </div>
+              </div>
+              
+              <!-- Step 2 -->
+              <div class="timeline-step" data-step="2">
+                <div class="step-circle">2</div>
+                <div class="step-info">
+                  <h4>Choose Feature</h4>
+                  <h5 dir="rtl">اختيار الميزة</h5>
+                  <p>Swipe to cycle options</p>
+                </div>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="timeline-step" data-step="3">
+                <div class="step-circle">3</div>
+                <div class="step-info">
+                  <h4>Scan or Capture</h4>
+                  <h5 dir="rtl">المسح والالتقاط</h5>
+                  <p>Aim camera & double tap</p>
+                </div>
+              </div>
+
+              <!-- Step 4 -->
+              <div class="timeline-step" data-step="4">
+                <div class="step-circle">4</div>
+                <div class="step-info">
+                  <h4>AI Analysis</h4>
+                  <h5 dir="rtl">التحليل بالذكاء الاصطناعي</h5>
+                  <p>Neural engine resolves frames</p>
+                </div>
+              </div>
+
+              <!-- Step 5 -->
+              <div class="timeline-step" data-step="5">
+                <div class="step-circle">5</div>
+                <div class="step-info">
+                  <h4>Hear Result</h4>
+                  <h5 dir="rtl">سماع النتيجة</h5>
+                  <p>TTS announcements play</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 8: Feature Map -->
+      <section class="slide" id="slide-8">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-sitemap"></i> SYSTEM CAPABILITIES</div>
+            <h2 class="slide-title">Feature Map</h2>
+            <p class="slide-desc">MY EYE combines multiple essential vision capabilities into a single cohesive, voice-guided suite.</p>
+            <p class="slide-desc-ar" dir="rtl">تطبيق MY EYE يجمع إمكانيات بصرية أساسية متعددة في حزمة برمجية واحدة متكاملة وموجهة صوتياً.</p>
+            
+            <div class="highlight-card electric-accent">
+              <p>A unified assistive platform that runs local neural networks to identify currency, obstacles, texts, and surroundings.</p>
+              <p class="ar" dir="rtl">منصة مساعدة موحدة تشغل شبكات عصبية محلية لتحديد العملات، العوائق، النصوص، والبيئة المحيطة.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <!-- Solution Universe -->
+            <div class="universe-container" id="solution-universe">
+              <!-- Central Glowing Core -->
+              <div class="core-3d-wrapper">
+                <div class="solution-core">
+                  <div class="core-glow-layer"></div>
+                  <i class="fa-solid fa-eye-slash core-icon"></i>
+                  <span class="core-label">MY EYE</span>
+                </div>
+                <div class="orbit-rings">
+                  <div class="orbit-ring ring-1 blue-ring"></div>
+                  <div class="orbit-ring ring-2 blue-ring"></div>
+                </div>
+              </div>
+
+              <!-- Orbiting Feature Nodes -->
+              <div class="orbiting-nodes-container">
+                <div class="orbit-node node-obstacle-sol" style="--delay: 0s;">
+                  <div class="node-glow-ball blue-ball"></div>
+                  <span class="node-label">Obstacle Det.<br><span class="ar">كشف العوائق</span></span>
+                </div>
+                <div class="orbit-node node-text-sol" style="--delay: -1.6s;">
+                  <div class="node-glow-ball blue-ball"></div>
+                  <span class="node-label">Text Reader<br><span class="ar">قارئ النصوص</span></span>
+                </div>
+                <div class="orbit-node node-currency-sol" style="--delay: -3.2s;">
+                  <div class="node-glow-ball blue-ball"></div>
+                  <span class="node-label">Currency Rec.<br><span class="ar">التعرف على العملات</span></span>
+                </div>
+                <div class="orbit-node node-medicine-sol" style="--delay: -4.8s;">
+                  <div class="node-glow-ball blue-ball"></div>
+                  <span class="node-label">Medicine Reader<br><span class="ar">قارئ الأدوية</span></span>
+                </div>
+                <div class="orbit-node node-surroundings-sol" style="--delay: -6.4s;">
+                  <div class="node-glow-ball blue-ball"></div>
+                  <span class="node-label">Object Identifier<br><span class="ar">تحديد الأشياء</span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 9: Obstacle Detection -->
+      <section class="slide" id="slide-9">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-triangle-exclamation"></i> CORE SAFETY FEATURE</div>
+            <h2 class="slide-title">Obstacle Detection</h2>
+            <p class="slide-desc">Helps users navigate safely by detecting obstacles, curbs, and path blocks in real time.</p>
+            <p class="slide-desc-ar" dir="rtl">يساعد المستخدمين على التنقل بأمان من خلال الكشف عن العوائق والمنحدرات في الوقت الفعلي.</p>
+            
+            <div class="highlight-card warning-accent">
+              <p>Uses deep camera feeds and neural network networks to analyze walking paths and provide immediate collision feedback.</p>
+              <p class="ar" dir="rtl">يستخدم تغذية الكاميرا العميقة لتوجيه مسارات المشي وتقديم تنبيهات الاصطدام الفورية.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <!-- Obstacle Hero Viewport -->
+            <div class="camera-viewport-container">
+              <div class="viewport-lens"></div>
+              <div class="viewport-glow"></div>
+              <div class="camera-viewport">
+                <!-- Glowing depth grid vectors -->
+                <div class="grid-vectors">
+                  <div class="vector-line vl-1"></div>
+                  <div class="vector-line vl-2"></div>
+                  <div class="vector-line vl-3"></div>
+                </div>
+                
+                <!-- Stylized obstacle item in path -->
+                <div class="obstacle-node-3d">
+                  <div class="box-outline"></div>
+                  <div class="node-target"><i class="fa-solid fa-ban"></i></div>
+                  <span class="warning-tag">Obstacle: Wall [0.8m]</span>
+                </div>
+                
+                <!-- Cyan safety lane path routing -->
+                <div class="safety-lane"></div>
+                
+                <!-- Tech camera scanner bar -->
+                <div class="scanner-sweep-line"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 10: Direction & Distance Logic -->
+      <section class="slide" id="slide-10">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-compass"></i> SPATIAL MAPPING</div>
+            <h2 class="slide-title">Direction & Distance</h2>
+            <p class="slide-desc">Estimates position and relative distance of path blockers to deliver highly actionable audio cues.</p>
+            <p class="slide-desc-ar" dir="rtl">تقدير موضع العوائق والمسافات النسبية لتقديم توجيهات صوتية فورية وعملية.</p>
+            
+            <div class="highlight-card electric-accent">
+              <p>Translates spatial coordinates into directional sectors (Left/Center/Right) and proximity thresholds (Near/Medium/Far).</p>
+              <p class="ar" dir="rtl">ترجمة الإحداثيات المكانية إلى قطاعات اتجاهية (يسار/وسط/يمين) وحدود مسافة (قريب/متوسط/بعيد).</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <!-- Processing sonar system -->
+            <div class="sonar-system-container">
+              <svg class="sonar-display-svg" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="sonar-center-glow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="var(--color-purple)" stop-opacity="0.25"/>
+                    <stop offset="100%" stop-color="transparent" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="center-ray-grad" x1="0%" y1="100%" x2="0%" y2="0%">
+                    <stop offset="0%" stop-color="transparent" stop-opacity="0"/>
+                    <stop offset="100%" stop-color="var(--color-warning)" stop-opacity="0.3"/>
+                  </linearGradient>
+                </defs>
+                
+                <!-- Center point radial background -->
+                <circle cx="150" cy="150" r="140" fill="url(#sonar-center-glow)"/>
+                
+                <!-- Sonar Grid Rings -->
+                <circle cx="150" cy="150" r="130" fill="none" class="sonar-grid-ring ring-far" stroke="rgba(157, 78, 221, 0.1)" stroke-width="1"/>
+                <circle cx="150" cy="150" r="90" fill="none" class="sonar-grid-ring ring-medium" stroke="rgba(157, 78, 221, 0.18)" stroke-width="1" stroke-dasharray="3 3"/>
+                <circle cx="150" cy="150" r="50" fill="none" class="sonar-near-ring" stroke="rgba(255, 42, 95, 0.35)" stroke-width="1.5"/>
+
+                <!-- Sector Highlight Cones -->
+                <polygon points="150,150 110,30 190,30" fill="url(#center-ray-grad)" />
+
+                <!-- Sector boundary lines -->
+                <line x1="150" y1="150" x2="60" y2="40" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1"/>
+                <line x1="150" y1="150" x2="240" y2="40" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1"/>
+                <line x1="150" y1="150" x2="150" y2="10" stroke="var(--color-warning-glow)" stroke-width="1" stroke-dasharray="2 2"/>
+                
+                <!-- Sonar Sweeper Ray -->
+                <line x1="150" y1="150" x2="150" y2="10" class="sonar-sweep-ray" stroke="rgba(0, 240, 255, 0.4)" stroke-width="1.5" />
+                
+                <!-- Text elements along sonar rings -->
+                <text x="150" y="32" class="sonar-svg-text text-warning" text-anchor="middle">Near [1m] / قريب</text>
+                <text x="150" y="72" class="sonar-svg-text text-purple" text-anchor="middle">Medium [2m] / متوسط</text>
+                <text x="150" y="112" class="sonar-svg-text text-dim" text-anchor="middle">Far [3m] / بعيد</text>
+              </svg>
+              
+              <!-- Sector overlays -->
+              <div class="sonar-direction sector-left">LEFT / يسار</div>
+              <div class="sonar-direction sector-center active-sector">CENTER / وسط</div>
+              <div class="sonar-direction sector-right">RIGHT / يمين</div>
+              
+              <!-- Voice Output Cue -->
+              <div class="sonar-voice-bubble">
+                <i class="fa-solid fa-volume-high"></i>
+                <span>"Caution: Obstacle Center Near / احذر: عائق في الوسط قريب"</span>
+              </div>
+              
+              <div class="sonar-core-node">
+                <i class="fa-solid fa-microchip"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 11: Currency Recognition -->
+      <section class="slide" id="slide-11">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-coins"></i> FINANCIAL ACCESS</div>
+            <h2 class="slide-title">Currency recognition</h2>
+            <p class="slide-desc">Identifies Egyptian banknotes instantly, enabling independent and reliable monetary transactions.</p>
+            <p class="slide-desc-ar" dir="rtl">التعرف الفوري على العملات الورقية المصرية، مما يتيح استقلالية تامة في المعاملات المالية.</p>
+            
+            <div class="highlight-card electric-accent">
+              <p>Optimized algorithms scan bill features under low-light conditions to announce values securely in Arabic or English.</p>
+              <p class="ar" dir="rtl">خوارزميات محسنة تمسح تفاصيل الفئات النقدية تحت ظروف الإضاءة الضعيفة لتعلن القيمة بالعربية أو الإنجليزية.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <!-- Stylized Egyptian banknotes floating cards -->
+            <div class="banknote-stack-container">
+              <div class="hologram-grid"></div>
+              
+              <!-- Banknote Card: 200 EGP -->
+              <div class="banknote-card card-200">
+                <div class="card-outline"></div>
+                <div class="banknote-info">
+                  <span class="value-egp">200</span>
+                  <span class="currency-tag">LE / جنيه</span>
+                </div>
+                <div class="recognize-status"><i class="fa-solid fa-circle-check"></i> Verified</div>
+              </div>
+              
+              <!-- Banknote Card: 100 EGP -->
+              <div class="banknote-card card-100">
+                <div class="card-outline"></div>
+                <div class="banknote-info">
+                  <span class="value-egp">100</span>
+                  <span class="currency-tag">LE / جنيه</span>
+                </div>
+                <div class="recognize-status"><i class="fa-solid fa-circle-check"></i> Verified</div>
+              </div>
+              
+              <!-- Laser scanners sweep -->
+              <div class="laser-scanner"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 12: Guided Currency Scan -->
+      <section class="slide" id="slide-12">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-hand-holding-dollar"></i> SMART PLACEMENT</div>
+            <h2 class="slide-title">Guided Scan</h2>
+            <p class="slide-desc">Guides the user to position banknotes correctly, increasing detection speed and accuracy.</p>
+            <p class="slide-desc-ar" dir="rtl">توجيه المستخدم لوضع الأوراق النقدية بشكل صحيح، مما يزيد سرعة الكشف ودقته.</p>
+            
+            <div class="highlight-card purple-accent">
+              <p>Prompts users with real-time audio guidance (e.g. "Move closer", "Turn right") if the note is cut off or blurry.</p>
+              <p class="ar" dir="rtl">إرشادات صوتية حية (مثل: "اقترب أكثر"، "اتجه لليمين") إذا كانت الورقة المالية غير واضحة.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <!-- Mockup screen scanner direction guides -->
+            <div class="interactive-mockup-container guided-container">
+              <div class="phone-mockup guidable-phone">
+                <div class="phone-screen">
+                  <div class="screen-grid"></div>
+                  
+                  <!-- Scanning bounding frame outline -->
+                  <div class="target-frame premium-frame">
+                    <div class="corner top-left"></div>
+                    <div class="corner top-right"></div>
+                    <div class="corner bottom-left"></div>
+                    <div class="corner bottom-right"></div>
+                    <div class="scanned-currency-ghost"></div>
+                  </div>
+                  
+                  <!-- Blinking arrow directions guides -->
+                  <div class="guide-arrows premium-arrows">
+                    <div class="arrow-indicator arrow-up"><i class="fa-solid fa-chevron-up"></i></div>
+                    <div class="arrow-indicator arrow-right active-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Overlapping prompt bubbles -->
+              <div class="prompt-bubbles-stack">
+                <div class="guidance-bubble bubble-1 warning-bubble">
+                  <span class="bubble-icon"><i class="fa-solid fa-arrow-right"></i></span>
+                  <div class="bubble-body">
+                    <strong>Move Right</strong>
+                    <span>حرك الهاتف لليمين</span>
+                  </div>
+                </div>
+                <div class="guidance-bubble bubble-2 active-bubble">
+                  <span class="bubble-icon"><i class="fa-solid fa-maximize"></i></span>
+                  <div class="bubble-body">
+                    <strong>Move Closer</strong>
+                    <span>اقترب أكثر</span>
+                  </div>
+                </div>
+                <div class="guidance-bubble bubble-3 success-bubble">
+                  <span class="bubble-icon"><i class="fa-solid fa-circle-check"></i></span>
+                  <div class="bubble-body">
+                    <strong>Hold Steady</strong>
+                    <span>اثبت الآن</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 13: Text Reader -->
+      <section class="slide" id="slide-13">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-book-open"></i> DOCUMENT READER</div>
+            <h2 class="slide-title">Text Reader (OCR)</h2>
+            <p class="slide-desc">Extracts characters from books, street signs, and packaging, converting it instantly to clear audio.</p>
+            <p class="slide-desc-ar" dir="rtl">استخراج الحروف من الكتب واللافتات والعبوات وتحويلها فوراً إلى صوت ناطق واضح.</p>
+            
+            <div class="highlight-card warning-accent">
+              <p>Supports offline local English OCR and online API networks for flexible, multilingual translation and synthesis.</p>
+              <p class="ar" dir="rtl">يدعم التعرف الضوئي غير المتصل للإنجليزية والشبكات المتصلة لقراءة النصوص العربية والمترجمة.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <!-- OCR scrolling laser and waves -->
+            <div class="ocr-scanner-container refined-ocr">
+              <div class="document-panel premium-doc">
+                <div class="doc-line line-active" data-line="0">
+                  <span class="ocr-num">01</span>
+                  <span class="line-text">MY EYE Assistive System / نظام ماي آي المساعد</span>
+                  <i class="fa-solid fa-circle-notch scanning-spinner"></i>
+                </div>
+                <div class="doc-line line-highlighted" data-line="1">
+                  <span class="ocr-num">02</span>
+                  <span class="line-text">Converting print to spoken voice / تحويل الكتابة إلى صوت</span>
+                  <i class="fa-solid fa-circle-notch scanning-spinner"></i>
+                </div>
+                <div class="doc-line" data-line="2">
+                  <span class="ocr-num">03</span>
+                  <span class="line-text">Empowering visual independence / تمكين الاستقلالية البصرية</span>
+                  <i class="fa-solid fa-circle-notch scanning-spinner"></i>
+                </div>
+                <div class="doc-line" data-line="3">
+                  <span class="ocr-num">04</span>
+                  <span class="line-text">Neural audio synthesis pipeline / معالجة الصوت بالشبكات العصبية</span>
+                  <i class="fa-solid fa-circle-notch scanning-spinner"></i>
+                </div>
+                
+                <!-- Laser line scrolling -->
+                <div class="ocr-laser sweep-active"></div>
+              </div>
+              
+              <div class="transformation-bridge">
+                <i class="fa-solid fa-arrow-down-long"></i>
+                <span>OCR EXTRACT → SPEECH OUT</span>
+              </div>
+              
+              <div class="soundwave-feedback premium-waves">
+                <span class="sw-line line-1"></span>
+                <span class="sw-line line-2"></span>
+                <span class="sw-line line-3"></span>
+                <span class="sw-line line-4"></span>
+                <span class="sw-line line-5"></span>
+                <span class="sw-line line-6"></span>
+                <span class="sw-line line-7"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 14: Object Identifier -->
+      <section class="slide" id="slide-14">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-cubes"></i> ENVIRONMENT AWARENESS</div>
+            <h2 class="slide-title">Object Identifier</h2>
+            <p class="slide-desc">Provides general scene understanding, enabling users to interpret surrounding rooms and objects.</p>
+            <p class="slide-desc-ar" dir="rtl">يوفر فهماً عاماً للمشهد، مما يمكن المستخدمين من التعرف على الغرف والأشياء المحيطة.</p>
+            
+            <div class="highlight-card electric-accent">
+              <p>Classifies spatial objects (chairs, tables, doors) and delivers detailed descriptions in audio feedback.</p>
+              <p class="ar" dir="rtl">يصنف الأجسام المحيطة (مثل الكراسي والطاولات والأبواب) ويوفر إيضاحات دقيقة عبر الصوت.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <!-- Bounding boxes semantic labels -->
+            <div class="camera-viewport-container analysis-container">
+              <div class="viewport-lens"></div>
+              <div class="camera-viewport viewport-analysis premium-analysis">
+                <div class="scanner-grid-overlay"></div>
+                
+                <!-- Object Node 1: Person -->
+                <div class="object-node box-person" style="top: 10%; left: 45%; width: 35%; height: 75%;">
+                  <div class="box-tag tag-purple">Person / شخص [92%]</div>
+                </div>
+                
+                <!-- Object Node 2: Chair -->
+                <div class="object-node box-chair" style="top: 40%; left: 5%; width: 35%; height: 50%;">
+                  <div class="box-tag tag-electric">Chair / كرسي [98%]</div>
+                </div>
+                
+                <!-- Object Node 3: Table -->
+                <div class="object-node box-table" style="top: 60%; left: 55%; width: 40%; height: 35%;">
+                  <div class="box-tag tag-cyan">Table / طاولة [94%]</div>
+                </div>
+
+                <!-- Object Node 4: Cup -->
+                <div class="object-node box-cup" style="top: 46%; left: 70%; width: 12%; height: 13%;">
+                  <div class="box-tag tag-warning">Cup / كوب [95%]</div>
+                </div>
+                
+                <!-- Object Node 5: Door -->
+                <div class="object-node box-door" style="top: 15%; left: 10%; width: 25%; height: 40%;">
+                  <div class="box-tag tag-dim">Door / باب [90%]</div>
+                </div>
+                
+                <div class="ai-nodes-overlay">
+                  <div class="node-dot nd-1"></div>
+                  <div class="node-dot nd-2"></div>
+                  <div class="node-dot nd-3"></div>
+                  <div class="node-dot nd-4"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 15: Medicine Reader -->
+      <section class="slide" id="slide-15">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-prescription-bottle-medical"></i> HEALTHCARE INTEGRITY</div>
+            <h2 class="slide-title">Medicine Reader</h2>
+            <p class="slide-desc">Scans medicine packages and labels to explain names, purposes, and crucial warning details.</p>
+            <p class="slide-desc-ar" dir="rtl">قراءة عبوات الأدوية والملصقات لتوضيح الأسماء والاستخدامات والتحذيرات الهامة.</p>
+            
+            <div class="highlight-card warning-accent">
+              <p>Provides critical safety parameters, protecting users against accidental misidentification of prescriptions.</p>
+              <p class="ar" dir="rtl">يوفر معايير أمان بالغة الأهمية تحمي المستخدمين من الخلط والتعرف الخاطئ على الأدوية.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <!-- Medical container frame scans -->
+            <div class="medicine-scanner-container">
+              <div class="medicine-box-card">
+                <div class="crosshair-target"></div>
+                <div class="med-label-header">
+                  <i class="fa-solid fa-heart-pulse"></i>
+                  <h4>Aspirin / أسبرين</h4>
+                </div>
+                <div class="med-details">
+                  <span class="detail-pill"><i class="fa-solid fa-circle-exclamation"></i> 81mg Dosage</span>
+                  <span class="detail-pill"><i class="fa-solid fa-clock"></i> Once Daily</span>
+                </div>
+                <div class="scanning-indicator"><i class="fa-solid fa-spinner"></i> Extracting Health Info...</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 16: System Architecture -->
+      <section class="slide" id="slide-16">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-network-wired"></i> SYSTEM CONFIG</div>
+            <h2 class="slide-title">System Architecture</h2>
+            <p class="slide-desc">Combines on-device edge computing with cloud intelligence to create a low-latency, reliable assistance pipeline.</p>
+            <p class="slide-desc-ar" dir="rtl">يجمع بين معالجة الأجهزة الطرفية والذكاء السحابي لإنشاء نظام توجيه ذي موثوقية عالية واستجابة سريعة.</p>
+            
+            <div class="highlight-card electric-accent">
+              <p>Workloads are dynamically split between local embedded neural nets for safety-critical tasks and cloud microservices for complex scans.</p>
+              <p class="ar" dir="rtl">تقسيم حيوي للمهام بين الشبكات العصبية المحلية للمهام الحيوية والخدمات السحابية الدقيقة للمسح المعقد.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="arch-stack-container">
+              <!-- Layer 1 -->
+              <div class="arch-layer layer-flutter">
+                <div class="layer-glow"></div>
+                <div class="layer-header"><i class="fa-brands fa-flutter icon-flutter"></i> FLUTTER LAYER</div>
+                <div class="layer-body">
+                  <span>UI Engine</span> • <span>Camera Stream</span> • <span>Audio Synthesis (TTS)</span>
+                </div>
+              </div>
+              
+              <!-- Connector 1 -->
+              <div class="arch-connector c-1">
+                <div class="connector-line"></div>
+                <i class="fa-solid fa-arrows-up-down"></i>
+              </div>
+              
+              <!-- Layer 2 -->
+              <div class="arch-layer layer-edge">
+                <div class="layer-glow"></div>
+                <div class="layer-header"><i class="fa-solid fa-microchip icon-edge"></i> EDGE AI MODELS (LOCAL)</div>
+                <div class="layer-body">
+                  <span>YOLOv8 TFLite</span> • <span>Obstacles</span> • <span>Currency Recognition</span>
+                </div>
+              </div>
+              
+              <!-- Connector 2 -->
+              <div class="arch-connector c-2">
+                <div class="connector-line"></div>
+                <i class="fa-solid fa-arrows-up-down"></i>
+              </div>
+              
+              <!-- Layer 3 -->
+              <div class="arch-layer layer-backend">
+                <div class="layer-glow"></div>
+                <div class="layer-header"><i class="fa-solid fa-server icon-cloud"></i> CLOUD API (FASTAPI)</div>
+                <div class="layer-body">
+                  <span>Arabic OCR</span> • <span>Object Identifier</span> • <span>Medicine Reader</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 17: Edge vs Cloud Decision -->
+      <section class="slide" id="slide-17">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-right-left"></i> INTELLIGENT ROUTING</div>
+            <h2 class="slide-title">Edge vs Cloud</h2>
+            <p class="slide-desc">Dynamically distributes AI workload: real-time safety queries run locally on-device, while heavy processing runs in the cloud.</p>
+            <p class="slide-desc-ar" dir="rtl">توزيع أعباء العمل الذكي: معالجة بيانات الأمان الحيوية محلياً، وتحليل النصوص والبيانات المعقدة سحابياً.</p>
+            
+            <div class="highlight-card purple-accent">
+              <p>Ensures that critical navigation warning systems stay active offline, with zero dependencies on cellular network speeds.</p>
+              <p class="ar" dir="rtl">يضمن بقاء أنظمة الإنذار الملاحية الحيوية نشطة بدون اتصال بالإنترنت، وبدون اعتماد على سرعة شبكة الهاتف.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="compare-container">
+              <!-- Left side: On-Device -->
+              <div class="compare-card edge-card">
+                <div class="card-glow-bg"></div>
+                <div class="compare-header">
+                  <i class="fa-solid fa-bolt text-cyan"></i>
+                  <h4>On-Device Edge</h4>
+                </div>
+                <ul class="compare-list">
+                  <li><i class="fa-solid fa-shield-halved text-cyan"></i> Obstacle Detection</li>
+                  <li><i class="fa-solid fa-coins text-cyan"></i> Currency Recognition</li>
+                  <li><i class="fa-solid fa-gauge-high text-cyan"></i> Fast Real-Time Inference</li>
+                </ul>
+                <div class="compare-footer-tag tag-cyan">
+                  <i class="fa-solid fa-microchip"></i> Local Execution
+                </div>
+              </div>
+              
+              <div class="compare-arrow">
+                <i class="fa-solid fa-shuffle"></i>
+              </div>
+              
+              <!-- Right side: Cloud -->
+              <div class="compare-card cloud-card">
+                <div class="card-glow-bg"></div>
+                <div class="compare-header">
+                  <i class="fa-solid fa-cloud text-purple"></i>
+                  <h4>Cloud API</h4>
+                </div>
+                <ul class="compare-list">
+                  <li><i class="fa-solid fa-language text-purple"></i> Arabic OCR / Text Reader</li>
+                  <li><i class="fa-solid fa-cubes text-purple"></i> Detailed Object Identifier</li>
+                  <li><i class="fa-solid fa-prescription-bottle-medical text-purple"></i> Medicine Info Extractor</li>
+                </ul>
+                <div class="compare-footer-tag tag-purple">
+                  <i class="fa-solid fa-server"></i> FastAPI Cloud
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 18: Flutter Layer -->
+      <section class="slide" id="slide-18">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-brands fa-flutter"></i> MOBILE FRONTEND</div>
+            <h2 class="slide-title">Flutter Layer</h2>
+            <p class="slide-desc">Constructs the user interface, manages camera streams, processes audio synthesis (TTS), captures gestures, and handles API networks.</p>
+            <p class="slide-desc-ar" dir="rtl">بناء واجهة المستخدم، وإدارة بث الكاميرا الحية، ومعالجة تحويل النصوص إلى صوت، والتقاط الإيماءات والاتصال بالشبكة.</p>
+            
+            <div class="highlight-card warning-accent">
+              <p>Written in Dart, the application serves as the user's primary interface, handling hardware access and voice feedback pipelines.</p>
+              <p class="ar" dir="rtl">تطبيق مكتوب بلغة Dart يمثل الواجهة الأساسية للمستخدم ويدير الوصول إلى المكونات ونظام الردود الصوتية.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="flutter-engine-container">
+              <div class="engine-phone-body">
+                <div class="phone-camera-lens"></div>
+                <div class="engine-screen">
+                  <div class="engine-node node-ui active">
+                    <i class="fa-solid fa-table-cells-large"></i>
+                    <span>UI Layout</span>
+                  </div>
+                  <div class="engine-node node-camera">
+                    <i class="fa-solid fa-camera"></i>
+                    <span>Camera Processor</span>
+                  </div>
+                  <div class="engine-node node-tts">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <span>Audio TTS</span>
+                  </div>
+                  <div class="engine-node node-gesture">
+                    <i class="fa-solid fa-hand-pointer"></i>
+                    <span>Gesture Listener</span>
+                  </div>
+                  <div class="engine-node node-api">
+                    <i class="fa-solid fa-network-wired"></i>
+                    <span>API Client</span>
+                  </div>
+                  <div class="phone-bottom-home"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 19: AI Models Layer -->
+      <section class="slide" id="slide-19">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-brain"></i> MACHINE LEARNING</div>
+            <h2 class="slide-title">AI Models Layer</h2>
+            <p class="slide-desc">Runs lightweight YOLOv8 models optimized via TFLite for fast local inference of path obstacles and Egyptian banknotes.</p>
+            <p class="slide-desc-ar" dir="rtl">تشغيل نماذج YOLOv8 خفيفة الوزن المحسنة عبر TFLite للاستدلال المحلي السريع للعوائق والعملات الورقية المصرية.</p>
+            
+            <div class="highlight-card electric-accent">
+              <p>PyTorch neural nets are compressed using quantization methods to run on consumer device chips with minimal battery drain.</p>
+              <p class="ar" dir="rtl">ضغط الشبكات العصبية (PyTorch) باستخدام طرق التكميم لتعمل على معالجات الهواتف بأقل استهلاك ممكن للبطارية.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="model-pipeline-container pipeline-4-steps">
+              <!-- Step 1: Training -->
+              <div class="pipeline-step step-training">
+                <div class="step-glow"></div>
+                <div class="step-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <strong>1. AI Training</strong>
+                <span>Dataset & Weights</span>
+              </div>
+              <div class="pipeline-connector">
+                <div class="flow-line"></div>
+                <i class="fa-solid fa-arrow-right"></i>
+              </div>
+              <!-- Step 2: YOLO Model -->
+              <div class="pipeline-step step-yolo">
+                <div class="step-glow"></div>
+                <div class="step-icon"><i class="fa-solid fa-brain"></i></div>
+                <strong>2. YOLOv8 Model</strong>
+                <span>Neural Net Architecture</span>
+              </div>
+              <div class="pipeline-connector">
+                <div class="flow-line"></div>
+                <i class="fa-solid fa-arrow-right"></i>
+              </div>
+              <!-- Step 3: TFLite -->
+              <div class="pipeline-step step-tflite">
+                <div class="step-glow"></div>
+                <div class="step-icon"><i class="fa-solid fa-shuffle"></i></div>
+                <strong>3. TFLite Quantize</strong>
+                <span>FP16/INT8 Compression</span>
+              </div>
+              <div class="pipeline-connector">
+                <div class="flow-line"></div>
+                <i class="fa-solid fa-arrow-right"></i>
+              </div>
+              <!-- Step 4: Device Inference -->
+              <div class="pipeline-step step-device">
+                <div class="step-glow"></div>
+                <div class="step-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <strong>4. Edge NPU/GPU</strong>
+                <span>Local &lt;50ms Run</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 20: API Layer -->
+      <section class="slide" id="slide-20">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-server"></i> BACKEND SERVICES</div>
+            <h2 class="slide-title">API Layer</h2>
+            <p class="slide-desc">FastAPI hub processes image uploads, routes OCR requests, identifies general scene elements, and parses health labels to return JSON responses.</p>
+            <p class="slide-desc-ar" dir="rtl">خادم FastAPI يعالج الصور المرفوعة، ويدير عمليات التعرف الضوئي، ويصنف الأشياء والبيانات الطبية ثم يعيد استجابات JSON.</p>
+            
+            <div class="highlight-card purple-accent">
+              <p>Provides robust security, structured schema verification, and asynchronous task execution for lightning-fast backend response times.</p>
+              <p class="ar" dir="rtl">يوفر حماية قوية، والتحقق من صحة هياكل البيانات الممررة، ومعالجة غير متزامنة لسرعة استجابة فائقة.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="api-hub-container">
+              <div class="hub-server-core">
+                <div class="server-radar"></div>
+                <i class="fa-solid fa-server"></i>
+                <strong>FastAPI Core Hub</strong>
+              </div>
+              
+              <div class="endpoint-node ep-ocr">
+                <div class="method POST">POST</div>
+                <div class="path">/api/ocr</div>
+                <div class="details">Arabic Reader</div>
+              </div>
+              
+              <div class="endpoint-node ep-detect">
+                <div class="method POST">POST</div>
+                <div class="path">/api/detect</div>
+                <div class="details">Scene Parser</div>
+              </div>
+              
+              <div class="endpoint-node ep-medicine">
+                <div class="method POST">POST</div>
+                <div class="path">/api/medicine</div>
+                <div class="details">Health Label</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 21: Integration Flow -->
+      <section class="slide" id="slide-21">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-route"></i> REQUEST LIFECYCLE</div>
+            <h2 class="slide-title">Integration Flow</h2>
+            <p class="slide-desc">Trace the complete path from a user trigger action to the camera capture, model inference, and spoken voice output feedback.</p>
+            <p class="slide-desc-ar" dir="rtl">تتبع مسار العملية بالكامل بدءاً من تفاعل المستخدم وحتى نطق التوجيه الصوتي.</p>
+            
+            <div class="highlight-card warning-accent">
+              <p>Demonstrates how the frontend app and the backend API work together seamlessly to generate immediate audio instructions.</p>
+              <p class="ar" dir="rtl">يوضح التوافق التام بين واجهة التطبيق وخادم الـ API لإنتاج توجيهات صوتية فورية.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="lifecycle-flow-container">
+              <div class="flow-step step-user">
+                <div class="step-num">01</div>
+                <div class="step-body">
+                  <i class="fa-solid fa-hand-pointer"></i>
+                  <strong>User Trigger</strong>
+                  <span>Double Tap Input</span>
+                </div>
+              </div>
+              <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+              <div class="flow-step step-camera">
+                <div class="step-num">02</div>
+                <div class="step-body">
+                  <i class="fa-solid fa-camera"></i>
+                  <strong>Frame Capture</strong>
+                  <span>Camera Stream</span>
+                </div>
+              </div>
+              <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+              <div class="flow-step step-routing">
+                <div class="step-num">03</div>
+                <div class="step-body">
+                  <i class="fa-solid fa-route"></i>
+                  <strong>Routing Logic</strong>
+                  <span>Local or API</span>
+                </div>
+              </div>
+              <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+              <div class="flow-step step-ai">
+                <div class="step-num">04</div>
+                <div class="step-body">
+                  <i class="fa-solid fa-brain"></i>
+                  <strong>AI Inference</strong>
+                  <span>Predict Results</span>
+                </div>
+              </div>
+              <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+              <div class="flow-step step-tts">
+                <div class="step-num">05</div>
+                <div class="step-body">
+                  <i class="fa-solid fa-volume-high"></i>
+                  <strong>Audio Output</strong>
+                  <span>TTS Synthesis</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 22: Model Decisions -->
+      <section class="slide" id="slide-22">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-diagram-project"></i> DECISION ARCHITECTURE</div>
+            <h2 class="slide-title">Model Decisions</h2>
+            <p class="slide-desc">Deploying specialized models instead of a single massive model ensures high accuracy, custom weights, and easy optimization scaling.</p>
+            <p class="slide-desc-ar" dir="rtl">استخدام مجموعة نماذج متخصصة بدلاً من نموذج واحد ضخم يضمن دقة عالية وتخصيص الأوزان وسهولة التوسع والتحسين.</p>
+            
+            <div class="highlight-card electric-accent">
+              <p>Splitting tasks prevents general parameter confusion and allows concurrent execution for instant feedback loop synthesis.</p>
+              <p class="ar" dir="rtl">تجزئة المهام يمنع تداخل الأوزان العامة للنماذج ويسمح بالمعالجة المتوازية للحصول على استجابات فورية.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="decisions-container">
+              <!-- Monolith Card -->
+              <div class="decision-card monolith-card">
+                <div class="card-status status-bad">
+                  <i class="fa-solid fa-circle-xmark"></i>
+                  <span>Monolithic Core</span>
+                </div>
+                <h4>One Huge Model</h4>
+                <ul class="decisions-list">
+                  <li><i class="fa-solid fa-xmark text-warning"></i> Slow Local Inference [1.5s+ latency]</li>
+                  <li><i class="fa-solid fa-xmark text-warning"></i> Heavy Battery & RAM Drain</li>
+                  <li><i class="fa-solid fa-xmark text-warning"></i> Tasks Interfere (Degrades Accuracy)</li>
+                </ul>
+              </div>
+              
+              <!-- Multi-Model Card -->
+              <div class="decision-card multi-card active-choice">
+                <div class="card-status status-good">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Recommended Architecture</span>
+                </div>
+                <h4>Specialized Multi-Modal</h4>
+                <ul class="decisions-list">
+                  <li><i class="fa-solid fa-check text-electric"></i> Fast local execution [&lt;35ms latency]</li>
+                  <li><i class="fa-solid fa-check text-electric"></i> Parallel isolate threading (no lag)</li>
+                  <li><i class="fa-solid fa-check text-electric"></i> Specialized custom weights (98%+ accuracy)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 23: Performance & Optimization -->
+      <section class="slide" id="slide-23">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-gauge-high"></i> SYSTEM PERFORMANCE</div>
+            <h2 class="slide-title">Performance & Optimization</h2>
+            <p class="slide-desc">Applies advanced optimizations including TFLite acceleration, frame throttling, worker isolates, and confidence thresholds for a stable experience.</p>
+            <p class="slide-desc-ar" dir="rtl">تطبيق تحسينات متقدمة تشمل تسريع TFLite، وتقنين معدل الإطارات، وعزل بيئة التشغيل، وتصفية مستويات الثقة لتقديم تجربة مستقرة.</p>
+            
+            <div class="highlight-card warning-accent">
+              <p>Throttling inference frames down to 10 FPS avoids device overheating while preserving seamless visual tracking fidelity.</p>
+              <p class="ar" dir="rtl">تقنين معدلات الاستدلال إلى 10 إطارات في الثانية يمنع سخونة الهاتف ويحافظ على دقة التتبع المستمر.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="perf-dashboard-container">
+              <!-- Radial Gauge -->
+              <div class="perf-gauge-box">
+                <svg class="gauge-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="50" cy="50" r="40" class="gauge-track" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="8" />
+                  <circle cx="50" cy="50" r="40" class="gauge-fill" fill="none" stroke="url(#gauge-gradient)" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="62.8" />
+                  <defs>
+                    <linearGradient id="gauge-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="var(--color-electric)" />
+                      <stop offset="100%" stop-color="var(--color-purple)" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <div class="gauge-center-text">
+                  <strong class="gauge-value">30 FPS</strong>
+                  <span class="gauge-label">Local Stream</span>
+                </div>
+              </div>
+              
+              <!-- Metrics Stack -->
+              <div class="perf-metrics-stack">
+                <!-- Item 1 -->
+                <div class="metric-item">
+                  <div class="metric-header">
+                    <span>TFLite Inference</span>
+                    <span class="metric-val">35ms</span>
+                  </div>
+                  <div class="metric-bar-bg">
+                    <div class="metric-bar bar-1"></div>
+                  </div>
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="metric-item">
+                  <div class="metric-header">
+                    <span>Frame Throttling</span>
+                    <span class="metric-val">10 FPS</span>
+                  </div>
+                  <div class="metric-bar-bg">
+                    <div class="metric-bar bar-2"></div>
+                  </div>
+                </div>
+                
+                <!-- Item 3 -->
+                <div class="metric-item">
+                  <div class="metric-header">
+                    <span>Isolate CPU Thread</span>
+                    <span class="metric-val">Low</span>
+                  </div>
+                  <div class="metric-bar-bg">
+                    <div class="metric-bar bar-3"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 24: Accessibility Decisions -->
+      <section class="slide" id="slide-24">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-eye-slash"></i> INCLUSIVE DESIGN</div>
+            <h2 class="slide-title">Accessibility Decisions</h2>
+            <p class="slide-desc">Designed from the ground up as a voice-first application, reducing visual dependency through natural gesture interactions.</p>
+            <p class="slide-desc-ar" dir="rtl">تم تصميم التطبيق من الأساس ليعتمد على التوجيه الصوتي، مما يقلل الاعتماد البصري من خلال تفاعلات وإيماءات طبيعية.</p>
+            
+            <div class="highlight-card electric-accent">
+              <p>Ensures that visually impaired users can seamlessly command the app using double-taps and audio confirmation cues.</p>
+              <p class="ar" dir="rtl">يضمن لضعاف البصر التحكم السلس في التطبيق باستخدام النقر المزدوج وتلقي تأكيدات صوتية فورية.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="accessibility-grid">
+              <div class="access-card card-voice">
+                <i class="fa-solid fa-microphone"></i>
+                <strong>Voice-First UI</strong>
+                <span>No Screen-Reader Dependency</span>
+              </div>
+              <div class="access-card card-gestures">
+                <i class="fa-solid fa-hand-pointer"></i>
+                <strong>Double-Tap Bindings</strong>
+                <span>Error-Free Touch Input</span>
+              </div>
+              <div class="access-card card-speech">
+                <i class="fa-solid fa-volume-high"></i>
+                <strong>Adaptive TTS</strong>
+                <span>Continuous Speech Synthesis</span>
+              </div>
+              <div class="access-card card-haptics">
+                <i class="fa-solid fa-mobile-retro"></i>
+                <strong>Haptic Feedbacks</strong>
+                <span>Tactile Vibration Confirmations</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 25: Challenges -->
+      <section class="slide" id="slide-25">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-triangle-exclamation"></i> TECHNICAL HURDLES</div>
+            <h2 class="slide-title">Challenges</h2>
+            <p class="slide-desc">Overcoming real-time latency limits, model accuracy trade-offs, and localized network speed variations.</p>
+            <p class="slide-desc-ar" dir="rtl">التغلب على حدود زمن الاستجابة الفوري، وتوازن دقة النماذج، واختلافات سرعة الشبكة المحلية.</p>
+            
+            <div class="highlight-card warning-accent">
+              <p>Complex visual tasks like OCR and medical descriptions require careful optimization to prevent battery and computational bottlenecks.</p>
+              <p class="ar" dir="rtl">المهام البصرية المعقدة مثل التعرف الضوئي والبيانات الطبية تتطلب تحسينات دقيقة لمنع استهلاك البطارية والمعالج.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="challenges-panel">
+              <div class="challenge-node ch-1">
+                <div class="ch-status"><i class="fa-solid fa-triangle-exclamation"></i> LATENCY</div>
+                <strong>Real-Time Performance</strong>
+                <span>Processing frames under 50ms</span>
+              </div>
+              <div class="challenge-node ch-2">
+                <div class="ch-status"><i class="fa-solid fa-circle-xmark"></i> ACCURACY</div>
+                <strong>Model False Positives</strong>
+                <span>Filtering out background clutter</span>
+              </div>
+              <div class="challenge-node ch-3">
+                <div class="ch-status"><i class="fa-solid fa-globe"></i> NETWORK</div>
+                <strong>Arabic OCR Limitations</strong>
+                <span>Extracting low-contrast scripts</span>
+              </div>
+              <div class="challenge-node ch-4">
+                <div class="ch-status"><i class="fa-solid fa-circle-exclamation"></i> SENSITIVITY</div>
+                <strong>Medicine Labels Detail</strong>
+                <span>Handling critical health data safely</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 26: Solutions -->
+      <section class="slide" id="slide-26">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-circle-check"></i> RESOLUTIONS</div>
+            <h2 class="slide-title">Solutions</h2>
+            <p class="slide-desc">Implemented optimizations to ensure safety, speed, and reliability in all user environments.</p>
+            <p class="slide-desc-ar" dir="rtl">تطبيق تحسينات تضمن الأمان والسرعة والموثوقية في جميع ظروف الاستخدام.</p>
+            
+            <div class="highlight-card purple-accent">
+              <p>Combined edge acceleration with custom FastAPI microservices and confidence limits for a zero-failure user experience.</p>
+              <p class="ar" dir="rtl">الجمع بين معالجة الأجهزة الطرفية وخدمات FastAPI ومستويات الثقة لتقديم تجربة استخدام خالية من الأخطاء.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="solutions-panel">
+              <div class="solution-row">
+                <div class="sol-left"><i class="fa-solid fa-bolt text-cyan"></i> TFLite Quantization</div>
+                <div class="sol-right">Resolves CPU Latency</div>
+              </div>
+              <div class="solution-row">
+                <div class="sol-left"><i class="fa-solid fa-clock text-cyan"></i> Frame Throttling</div>
+                <div class="sol-right">Resolves Battery Drain</div>
+              </div>
+              <div class="solution-row">
+                <div class="sol-left"><i class="fa-solid fa-sliders text-cyan"></i> Threshold Filters</div>
+                <div class="sol-right">Resolves False Positives</div>
+              </div>
+              <div class="solution-row">
+                <div class="sol-left"><i class="fa-solid fa-server text-cyan"></i> Hybrid Processing</div>
+                <div class="sol-right">Resolves Network Lag</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 27: Results & Impact -->
+      <section class="slide" id="slide-27">
+        <div class="slide-content grid-2">
+          <div class="text-side">
+            <div class="badge"><i class="fa-solid fa-award"></i> FINAL RESULTS</div>
+            <h2 class="slide-title">Results & Impact</h2>
+            <p class="slide-desc">Successfully delivered a fully functional assistive vision app that empowers visually impaired users to navigate independently.</p>
+            <p class="slide-desc-ar" dir="rtl">تقديم تطبيق مساعد بصري كامل العمل يُمكّن ضعاف البصر من التنقل والاستقلالية التامة.</p>
+            
+            <div class="highlight-card electric-accent">
+              <p>Combines local safety routing and FastAPI backend endpoints to deliver low-latency voice instructions.</p>
+              <p class="ar" dir="rtl">دمج التوجيه المحلي الآمن مع خادم FastAPI لتقديم تعليمات صوتية بأقل زمن استجابة.</p>
+            </div>
+          </div>
+          <div class="visual-side">
+            <div class="results-dashboard">
+              <div class="metric-circle-glowing">
+                <i class="fa-solid fa-circle-check text-cyan" style="font-size: 2.2rem; filter: drop-shadow(0 0 8px var(--color-electric-glow));"></i>
+                <span class="metric-text">ACTIVE</span>
+              </div>
+              <div class="results-stats-box">
+                <div class="stat-item">
+                  <strong>5 Core Features</strong>
+                  <span>Fully Integrated & Functional</span>
+                </div>
+                <div class="stat-item">
+                  <strong>Local AI + API Hybrid System</strong>
+                  <span>Optimized Processing Router</span>
+                </div>
+                <div class="stat-item">
+                  <strong>Voice-Guided Experience</strong>
+                  <span>Inclusive Sight-Free Navigation</span>
+                </div>
+                <div class="stat-item">
+                  <strong>Working Prototype</strong>
+                  <span>Validated Assistance Deck</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 28: Future Work + Q&A -->
+      <section class="slide" id="slide-28">
+        <div class="slide-content vertical-layout closing-hero-content">
+          <!-- Center Header -->
+          <div class="center-header closing-header">
+            <div class="badge"><i class="fa-solid fa-map-location-dot"></i> CONCLUSION</div>
+            <h2 class="slide-title">Future Work & Q&A</h2>
+            <p class="slide-desc">Next development phases to scale MY EYE, followed by open Q&A.</p>
+            <p class="slide-desc-ar" dir="rtl">مراحل التطوير القادمة لتوسيع تطبيق ماي آي، تليها الأسئلة والاستفسارات.</p>
+          </div>
+
+          <!-- Hero Closing Visual Core -->
+          <div class="closing-showcase">
+            <div class="closing-eye-card">
+              <i class="fa-solid fa-eye-slash closing-eye-logo"></i>
+              <h3 class="closing-logo-text">MY <span class="gradient-text">EYE</span></h3>
+              <div class="thank-you-badge">THANK YOU / شكرًا لكم</div>
+            </div>
+
+            <!-- Future Roadmap Grid (5 Items) -->
+            <div class="conclusion-roadmap">
+              <div class="roadmap-item">
+                <span class="roadmap-badge badge-gps"><i class="fa-solid fa-location-crosshairs"></i></span>
+                <div class="roadmap-body">
+                  <strong>GPS Navigation</strong>
+                  <span>التوجيه الجغرافي</span>
+                </div>
+              </div>
+              <div class="roadmap-item">
+                <span class="roadmap-badge badge-ocr"><i class="fa-solid fa-language"></i></span>
+                <div class="roadmap-body">
+                  <strong>Offline Arabic OCR</strong>
+                  <span>قراءة النصوص العربية</span>
+                </div>
+              </div>
+              <div class="roadmap-item">
+                <span class="roadmap-badge badge-med"><i class="fa-solid fa-prescription-bottle-medical"></i></span>
+                <div class="roadmap-body">
+                  <strong>Better Medicine Dataset</strong>
+                  <span>توسيع قاعدة البيانات</span>
+                </div>
+              </div>
+              <div class="roadmap-item">
+                <span class="roadmap-badge badge-play"><i class="fa-brands fa-google-play"></i></span>
+                <div class="roadmap-body">
+                  <strong>Play Store Release</strong>
+                  <span>النشر على المتجر</span>
+                </div>
+              </div>
+              <div class="roadmap-item">
+                <span class="roadmap-badge badge-test"><i class="fa-solid fa-vial-circle-check"></i></span>
+                <div class="roadmap-body">
+                  <strong>User Testing</strong>
+                  <span>اختبارات المستخدمين</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Closing Bottom Accent -->
+          <div class="closing-accent-banner">
+            <p><i class="fa-solid fa-circle-nodes"></i> Ready for final defense review. We welcome your questions.</p>
+            <p class="ar" dir="rtl">مستعدون للمناقشة النهائية والإجابة على استفساراتكم.</p>
+          </div>
+        </div>
+      </section>
+
+
+    </main>
+
+    <!-- Navigation Overlay -->
+    <footer class="pres-controls">
+      <div class="progress-indicator-container">
+        <div class="progress-bar" id="pres-progress-bar"></div>
+      </div>
+      <div class="controls-content">
+        <div class="slide-counter">
+          Slide <span id="current-slide-num" class="highlight">1</span> of <span id="total-slides-num">28</span>
+        </div>
+        <div class="nav-buttons">
+          <button id="prev-btn" class="nav-btn" title="Previous Slide (Left Arrow / Backspace)"><i class="fa-solid fa-chevron-left"></i></button>
+          <button id="next-btn" class="nav-btn" title="Next Slide (Right Arrow / Spacebar)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
